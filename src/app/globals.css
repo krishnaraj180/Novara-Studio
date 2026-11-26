@@ -2,13 +2,60 @@
 @tailwind components;
 @tailwind utilities;
 
-:root { --color-ink: 60 8% 97%; --color-surface: 0 0% 100%; --color-primary: 240 13% 7%; --color-accent: 87 67% 30%; --color-muted: 240 6% 34%; --color-line: 60 8% 87%; --grid-line: rgba(16, 16, 20, .08); }
-.dark { --color-ink: 240 13% 7%; --color-surface: 240 10% 11%; --color-primary: 60 11% 97%; --color-accent: 81 84% 69%; --color-muted: 240 6% 61%; --color-line: 240 7% 20%; --grid-line: rgba(247, 247, 242, .07); }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { background: hsl(var(--color-ink)); color: hsl(var(--color-primary)); font-family: var(--font-manrope), sans-serif; }
-::selection { background: hsl(var(--color-accent)); color: hsl(var(--color-ink)); }
-:focus-visible { outline: 2px solid hsl(var(--color-accent)); outline-offset: 4px; }
-.grid-lines { background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px), linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px); background-size: 5rem 5rem; }
-.display { font-family: var(--font-space-grotesk), sans-serif; letter-spacing: -.07em; }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+:root {
+  --color-ink: 60 8% 97%;
+  --color-surface: 0 0% 100%;
+  --color-primary: 240 13% 7%;
+  --color-accent: 87 67% 30%;
+  --color-muted: 240 6% 34%;
+  --color-line: 60 8% 87%;
+  --grid-line: rgba(16, 16, 20, 0.08);
+}
+.dark {
+  --color-ink: 240 13% 7%;
+  --color-surface: 240 10% 11%;
+  --color-primary: 60 11% 97%;
+  --color-accent: 81 84% 69%;
+  --color-muted: 240 6% 61%;
+  --color-line: 240 7% 20%;
+  --grid-line: rgba(247, 247, 242, 0.07);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: hsl(var(--color-ink));
+  color: hsl(var(--color-primary));
+  font-family: var(--font-manrope), sans-serif;
+}
+::selection {
+  background: hsl(var(--color-accent));
+  color: hsl(var(--color-ink));
+}
+:focus-visible {
+  outline: 2px solid hsl(var(--color-accent));
+  outline-offset: 4px;
+}
+.grid-lines {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 5rem 5rem;
+}
+.display {
+  font-family: var(--font-space-grotesk), sans-serif;
+  letter-spacing: -0.07em;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

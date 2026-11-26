@@ -93,8 +93,8 @@ There are currently no automated unit or end-to-end test scripts configured, so 
 
 The application has one optional public variable:
 
-| Variable | Required | Purpose |
-| --- | --- | --- |
+| Variable               | Required                     | Purpose                                                                                                  |
+| ---------------------- | ---------------------------- | -------------------------------------------------------------------------------------------------------- |
 | `NEXT_PUBLIC_SITE_URL` | Only for production metadata | Absolute deployed URL used for `metadataBase`, canonical metadata, sitemap, and robots sitemap reference |
 
 Copy `.env.example` to `.env.local` and replace the example value only after a real deployment URL exists. No secrets, credentials, API keys, backend services, or database connections are required.
